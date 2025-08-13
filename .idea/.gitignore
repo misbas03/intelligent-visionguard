@@ -1,0 +1,9 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+echo "venv/
+__pycache__/
+*.pyc
+.DS_Store
+outputs/" > .gitignore
